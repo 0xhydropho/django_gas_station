@@ -1,0 +1,4 @@
+venv/
+packages/
+data/geocoder.py
+data/fuel-prices-for-be-assessment.csv

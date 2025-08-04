@@ -1,0 +1,8 @@
+pandas
+requests
+django==3.2.23
+djangorestframework
+psycopg2-binary
+folium
+# ./packages/GDAL-3.9.2-cp39-cp39-win_amd64.whl # for windows
+gunicorn
